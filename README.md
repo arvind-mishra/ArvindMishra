@@ -23,7 +23,7 @@ I enjoy working across **Linux and Windows**, collaborating with **cross-functio
 - **JavaScript**, **jQuery**, **HTML/CSS**, **Bootstrap**
 
 ### 🗄️ Databases:
-- **MySQL**, **PostgreSQL**, **MongoDB**, **Cosmos DB**
+- **MySQL**, **PostgreSQL**, **Cosmos DB**
 
 ### ⚙️ Tools & Platforms:
 - **Azure DevOps**, **Git**, **Bitbucket**
