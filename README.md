@@ -51,7 +51,7 @@ I enjoy working across **Linux and Windows**, collaborating with **cross-functio
 
 ## 📈 Career Timeline
 
-- 🧠 **Python Developer** — Clavax Technologies *(2018 – Present)*
+- 🧠 **Python Developer** — Clavax Technologies *(2018 – 2025)*
 - 🛠️ **PHP Developer** — Techjockey Infotech *(2017 – 2018)*
 - 🌐 **Web Developer** — Eweblabs *(2015 – 2017)*
 - 🖧 **Network Support Engineer** — R K Telesystem *(2013 – 2015)*
