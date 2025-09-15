@@ -10,7 +10,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a dynamic IT professional with over **8 years of hands-on experience** in **Python**, **PHP**, and **web development**. I specialize in building efficient, testable, and scalable applications tailored for domains like **e-commerce**, **real estate**, **energy**, and **matrimonial services**.
+I'm a dynamic IT professional with over **10 years of hands-on experience** in **Python**, **PHP**, and **web development**. I specialize in building efficient, testable, and scalable applications tailored for domains like **e-commerce**, **real estate**, **energy**, and **matrimonial services**.
 
 I enjoy working across **Linux and Windows**, collaborating with **cross-functional teams**, and consistently improving my skill set by adopting modern tools and frameworks like **Azure DevOps**, **Git**, and **Bitbucket**.
 
